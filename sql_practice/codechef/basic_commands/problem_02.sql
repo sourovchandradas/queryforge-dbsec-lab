@@ -1,4 +1,4 @@
--- Codechef SQL Practice
+-- CodeChef SQL Practice
 -- Problem: High Price of Products
 -- Link: https://www.codechef.com/practice/course/sql-case-studies-topic-wise/SQLBP01/problems/SQLPBP12
 
