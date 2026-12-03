@@ -1,0 +1,2 @@
+SELECT * FROM Customers
+WHERE CustomerID NOT BETWEEN 10 AND 60;
