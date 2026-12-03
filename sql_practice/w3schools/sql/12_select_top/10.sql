@@ -1,0 +1,3 @@
+SELECT * FROM Customers
+ORDER BY CustomerName DESC
+FETCH FIRST 5 ROWS ONLY;
