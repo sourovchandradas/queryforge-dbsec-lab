@@ -1,4 +1,4 @@
--- Codechef Practice Problem
+-- CodeChef Practice Problem
 -- Problem: Article views
 -- Link: https://www.codechef.com/practice/course/sql-case-studies-topic-wise/SQLBP01/problems/SQLPBP06
 
