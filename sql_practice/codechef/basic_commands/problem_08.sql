@@ -1,4 +1,4 @@
--- Codechef SQL Practice
+-- CodeChef SQL Practice
 -- Problem: Handling NULL Values
 -- Link: https://www.codechef.com/practice/course/sql-case-studies-topic-wise/SQLBP01/problems/SQLPBP07
 
