@@ -1,0 +1,3 @@
+SELECT * FROM Products
+WHERE Price NOT BETWEEN 10 AND 20 
+AND CategoryID IN(1, 2, 3);
