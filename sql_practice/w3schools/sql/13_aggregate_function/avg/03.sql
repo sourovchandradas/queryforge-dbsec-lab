@@ -1,3 +1,2 @@
 SELECT AVG(Price) AS [average price]
-FROM Products
-WHERE CategoryID = 1;
+FROM Products;
