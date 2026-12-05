@@ -1,4 +1,6 @@
-SELECT Country FROM Customers
+SELECT Country 
+FROM Customers
 UNION ALL
-SELECT Country FROM Suppliers
+SELECT Country 
+FROM Suppliers
 ORDER BY Country;
