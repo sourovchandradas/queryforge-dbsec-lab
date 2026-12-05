@@ -1,1 +1,4 @@
-
+SELECT Orders.OrderId, Employees.LastName, Employees.FirstName
+FROM Orders
+RIGHT JOIN Employees
+ON Orders.EmployeeID = Employees.EmployeeID;
