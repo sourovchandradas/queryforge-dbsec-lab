@@ -1,1 +1,2 @@
-SELECT CustomerName, /*City,*/ Country FROM Customers;
+SELECT CustomerName, /*City,*/ Country
+FROM Customers;
