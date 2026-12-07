@@ -1,0 +1,3 @@
+-- CodeChef SQL Practice - Case Study - CodeChef Database
+-- Problem: Find team with highest average rating
+-- Link: https://www.codechef.com/practice/course/sql-case-studies-topic-wise/SQLPRAC06/problems/SQLP60
