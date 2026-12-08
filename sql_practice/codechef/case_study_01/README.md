@@ -5,7 +5,7 @@ A beginner-friendly SQL practice project based on the CodeChef database. This ca
 ## What This Project Covers
 
 - Selecting and filtering data
-- Aggregate functions suchs as `COUNT`, `SUM`, `AVG`, `MIN`, and `MAX`
+- Aggregate functions such as `COUNT`, `SUM`, `AVG`, `MIN`, and `MAX`
 - Sorting query results
 - Using `CASE` statements
 - Joining related tables
