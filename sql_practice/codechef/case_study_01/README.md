@@ -95,6 +95,6 @@ Start with `labs/01.sql` and move in order. For each exercise:
 
 ## Original Source
 
-This practice case study is based on the [CodeChef SQL Case Studies](https://www.codechef.com/practice/course/sql-case-studies-topic-wise) course.
+This practice case study is based on the [CodeChef SQL Case Studies](https://www.codechef.com/practice/course/sql-case-studies-topic-wise/SQLPRAC05/problems/SQLP41) course.
 
 The original dataset and exercise descriptions belong to CodeChef. This repository is for learning and SQL practice.
