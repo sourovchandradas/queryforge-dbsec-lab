@@ -23,5 +23,5 @@ HAVING AVG(Users.rating) = (
         GROUP BY
             Teams.team_id,
             Teams.name
-    ) x
+    ) s
 );
