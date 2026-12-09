@@ -1,0 +1,25 @@
+INSERT INTO Users
+(user_id, name, email, phone, address)
+VALUES
+(1, 'John Smith', 'john.smith@example.com', '123-456-7890', '123 Main St'),
+(2, 'Jane Doe', 'jane.doe@example.com', '987-654-3210', '456 Elm St'),
+(3, 'David Johnson', 'david.johnson@example.com', '555-555-5555', '789 Oak Ave'),
+(4, 'Sarah Wilson', 'sarah.wilson@example.com', '111-222-3333', '321 Pine St'),
+(5, 'Michael Brown', 'michael.brown@example.com', '444-444-4444', '789 Maple Ln'),
+(6, 'Emily Davis', 'emily.davis@example.com', '666-777-8888', '987 Cedar Rd'),
+(7, 'Jessica Lee', 'jessica.lee@example.com', '999-888-7777', '654 Walnut St'),
+(8, 'Andrew Miller', 'andrew.miller@example.com', '222-333-4444', '321 Oakwood Dr'),
+(9, 'Olivia Moore', 'olivia.moore@example.com', '777-777-7777', '456 Elmwood Ave'),
+(10, 'Ethan Wilson', 'ethan.wilson@example.com', '888-999-0000', '789 Pine Ave'),
+(11, 'Samantha Johnson', 'sam.johnson@example.com', '555-123-4567', '123 Elm St'),
+(12, 'Benjamin Davis', 'ben.davis@example.com', '111-222-3333', '456 Oak Ave'),
+(13, 'Ava Wilson', 'ava.wilson@example.com', '777-888-9999', '789 Maple Dr'),
+(14, 'Noah Thompson', 'noah.thompson@example.com', '444-555-6666', '987 Cedar St'),
+(15, 'Sophia Anderson', 'sophia.anderson@example.com', '222-111-3333', '654 Walnut Ave'),
+(16, 'Mia Roberts', 'mia.roberts@example.com', '666-777-8888', '321 Oakwood Ln'),
+(17, 'Ethan Johnson', 'ethan.johnson@example.com', '888-999-0000', '456 Elmwood Dr'),
+(18, 'Isabella Davis', 'isabella.davis@example.com', '777-888-9999', '789 Pine St'),
+(19, 'Liam Wilson', 'liam.wilson@example.com', '111-222-3333', '123 Main Ave'),
+(20, 'Ava Smith', 'ava.smith@example.com', '444-555-6666', '456 Elm Dr'),
+(21, 'Benjamin Johnson', 'ben.johnson@example.com', '555-123-4567', '789 Oakwood St'),
+(22, 'Emma Thompson', 'emma.thompson@example.com', '777-777-7777', '987 Cedar Ave');
