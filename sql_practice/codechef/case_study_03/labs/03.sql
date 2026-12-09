@@ -1,3 +1,3 @@
 -- CodeChef SQL Practice - Case Study - Happy Even House Rental App
--- Problem: 
--- Link: 
+-- Problem: Advanced SQL Subquery Rating Filter
+-- Link: https://www.codechef.com/practice/course/sql-case-studies-topic-wise/SQLPRAC04/problems/SQLP33
