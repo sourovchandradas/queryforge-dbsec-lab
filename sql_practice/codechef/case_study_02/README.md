@@ -109,6 +109,6 @@ Running the schema files first prevents table dependency errors.
 
 ## Original Source
 
-This case study is based on the [CodeChef SQL Case Studies](https://www.codechef.com/practice/course/sql-case-studies-topic-wise) course.
+This case study is based on the [CodeChef SQL Case Studies](https://www.codechef.com/practice/sql-case-studies-topic-wise) course.
 
 The original dataset and exercise descriptions belong to CodeChef. This repository is for learning and SQL practice.
