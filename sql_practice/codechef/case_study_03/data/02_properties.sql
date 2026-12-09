@@ -1,0 +1,27 @@
+INSERT INTO Properties
+(property_id, title, description, rating, location)
+VALUES
+(1, 'City Center Apartment', 'Conveniently located apartment in the city center.', 4.5, 'New York, NY'),
+(2, 'Coastal Cottage', 'Charming cottage by the beach with ocean views.', 4.2, 'Malibu, CA'),
+(3, 'Elegant Townhouse', 'Luxurious townhouse with high-end amenities.', 4.8, 'London, UK'),
+(4, 'Lakeside Cabin', 'Peaceful cabin situated by a serene lake.', 4.0, 'Vancouver, Canada'),
+(5, 'Mountain Chalet', 'Cozy and rustic chalet nestled in the mountains.', 4.2, 'Aspen, CO'),
+(6, 'Luxury Beach House', 'Spacious beach house with lavish interiors.', 4.8, 'Miami, FL'),
+(7, 'Urban Studio', 'Stylish studio apartment in the heart of the city.', 4.0, 'Paris, France'),
+(8, 'Country House', 'Picturesque country house surrounded by nature.', 4.5, 'Tuscany, Italy'),
+(9, 'Studio Apartment', 'Modern studio apartment with all necessary amenities.', 3.5, 'Tokyo, Japan'),
+(10, 'Cozy Cabin', 'Quaint cabin perfect for a relaxing getaway.', 4.2, 'Lake Tahoe, CA'),
+(11, 'Lakeside Villa', 'Luxurious villa with stunning lake views.', 4.6, 'Geneva, Switzerland'),
+(12, 'Ski Resort Chalet', 'Ski-in, ski-out chalet in a popular ski resort.', 4.3, 'Whistler, Canada'),
+(13, 'Historic Mansion', 'Grand mansion with a rich history and elegant interiors.', 4.7, 'Rome, Italy'),
+(14, 'Modern Loft', 'Trendy loft apartment with an open floor plan.', 4.0, 'Berlin, Germany'),
+(15, 'Beachfront Bungalow', 'Cozy bungalow located right on the beach.', 4.2, 'Bali, Indonesia'),
+(16, 'Countryside Farmhouse', 'Quaint farmhouse surrounded by scenic countryside.', 4.5, 'Provence, France'),
+(17, 'Oceanview Penthouse', 'Luxurious penthouse with breathtaking ocean views.', 4.8, 'Sydney, Australia'),
+(18, 'Mountain Retreat', 'Secluded retreat nestled in the mountains.', 4.0, 'Banff, Canada'),
+(19, 'Vineyard Estate', 'Estate with vineyards and stunning landscape.', 4.5, 'Napa Valley, CA'),
+(20, 'City View Condo', 'Stylish condo with panoramic city views.', 4.2, 'Dubai, UAE'),
+(21, 'Lakeside Resort', 'Resort with lakeside cabins and recreational activities.', 4.6, 'Lake District, UK'),
+(22, 'Beachfront Villa', 'Spacious villa with direct beach access.', 4.3, 'Phuket, Thailand'),
+(23, 'Rustic Log Cabin', 'Cozy log cabin with a rustic charm.', 4.7, 'Montana, USA'),
+(24, 'Skyline Apartment', 'Apartment with stunning skyline views.', 4.0, 'New York, NY');
