@@ -1,0 +1,3 @@
+-- CodeChef SQL Practice - Case Study - Library Management System
+-- Problem: Library Reservation Hold Duration SQL
+-- Link: https://www.codechef.com/practice/course/sql-case-studies-topic-wise/SQLPRAC08/problems/SQLP77
