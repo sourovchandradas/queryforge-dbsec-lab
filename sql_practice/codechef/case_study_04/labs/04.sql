@@ -1,0 +1,3 @@
+-- CodeChef SQL Practice - Case Study - Library Management System
+-- Problem: Analyzing Library Borrowing Patterns
+-- Link: https://www.codechef.com/practice/course/sql-case-studies-topic-wise/SQLPRAC08/problems/SQLP74
