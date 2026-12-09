@@ -1,0 +1,3 @@
+-- CodeChef SQL Practice - Case Study - Library Management System
+-- Problem: Analyzing Book Genre Availability SQL
+-- Link: https://www.codechef.com/practice/course/sql-case-studies-topic-wise/SQLPRAC08/problems/SQLP73
