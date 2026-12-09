@@ -1,0 +1,3 @@
+-- CodeChef SQL Practice - Case Study - Library Management System
+-- Problem: SQL Case Conditional Library Query
+-- Link: https://www.codechef.com/practice/course/sql-case-studies-topic-wise/SQLPRAC08/problems/SQLP75
