@@ -1,0 +1,2 @@
+SELECT * FROM Orders
+WHERE total_amount BETWEEN 3000 AND 50000;
