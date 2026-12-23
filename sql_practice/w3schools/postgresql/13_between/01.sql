@@ -1,0 +1,2 @@
+SELECT * FROM Products
+WHERE price BETWEEN 300 AND 3100;
