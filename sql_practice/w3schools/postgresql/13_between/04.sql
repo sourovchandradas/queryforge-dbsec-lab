@@ -1,0 +1,2 @@
+SELECT * FROM Orders
+WHERE order_date BETWEEN '2025-06-1' AND  '2025-06-13';
